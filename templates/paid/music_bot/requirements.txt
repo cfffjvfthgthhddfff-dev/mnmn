@@ -1,0 +1,6 @@
+python-telegram-bot>=22.7,<23
+python-dotenv>=1.0,<2
+yt-dlp[default,deno]>=2025.10.22
+Telethon>=1.36,<2
+py-tgcalls>=2.3.3,<3
+static-ffmpeg>=3.0,<4
