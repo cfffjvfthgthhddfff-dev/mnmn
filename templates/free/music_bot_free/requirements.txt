@@ -1,0 +1,9 @@
+python-telegram-bot>=22.7,<23
+SQLAlchemy[asyncio]>=2.0,<3
+aiosqlite>=0.20
+asyncpg>=0.29,<1
+pyaes>=1.6.1,<2
+python-dotenv>=1.0,<2
+yt-dlp>=2024.10.22
+Telethon>=1.36,<2
+py-tgcalls>=2.3.3,<3
